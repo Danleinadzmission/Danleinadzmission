@@ -8,7 +8,9 @@ Junior full-stack developer in Auckland, NZ. I build web apps end to end with Ja
 - 📫 [LinkedIn](https://www.linkedin.com/in/daniel-overton-dev)
 
 ## Tech stack
-<p align="left"><img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,mongodb,mysql,azure,aws,docker,git&perline=10" /></p>
+![Tech stack](https://skillicons.dev/icons?i=js,ts,react,nodejs,mongodb,mysql,azure,aws,docker,linux,git&perline=11)
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ## Featured projects
 | Project | What it does | Tech |

@@ -1,4 +1,6 @@
 # Hi, I'm Daniel Overton 👋
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&width=500&lines=Junior+Full-Stack+Developer;React+%C2%B7+Node.js+%C2%B7+MongoDB;From+building+sites+to+building+apps;Open+to+junior+dev+roles)
+
 Junior full-stack developer in Auckland, NZ. I build web apps end to end with JavaScript, TypeScript, React, Node.js and MongoDB, and deploy them on Azure, AWS and Render. Before tech I spent six years as a Site Supervisor in construction, leading teams on builds like Air New Zealand's Hangar 4.
 
 - 🔭 Looking for: junior developer roles
@@ -18,3 +20,7 @@ Junior full-stack developer in Auckland, NZ. I build web apps end to end with Ja
 | Level Up Works teacher platform (private Mission Ready repo) | Lets teachers manage student progress and assignments; I built the student progress tracker and student profile pages | React · Node.js · MySQL |
 | [Trade Me Redesign](https://github.com/Danleinadzmission/trademe-redesign) | Trade Me's Home & Living pages rebuilt as a full-stack app with simulated auctions | React · Node.js · Express · MongoDB · Render |
 | [NZ Construction QA Tool](https://github.com/Danleinadzmission/NZ_CONSTRUCTION_QATOOL) (personal project) | Mobile-first QA and health & safety app for NZ commercial construction: QA sheets (or AI-generated from specs), defects by trade, council-ready evidence packs | Next.js · TypeScript · Supabase · Claude API |
+
+
+## GitHub streak
+![GitHub Streak](https://streak-stats.demolab.com?user=Danleinadzmission&theme=tokyonight&hide_border=true)

@@ -6,7 +6,7 @@ Junior full-stack developer in Auckland, NZ. I build web apps end to end with Ja
 - 📫 [LinkedIn](https://www.linkedin.com/in/daniel-overton-dev)
 
 ## Tech stack
-JavaScript · TypeScript · React · Node.js · MongoDB · MySQL · Azure · AWS · Docker · Git
+<p align="left"><img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,mongodb,mysql,azure,aws,docker,git&perline=10" /></p>
 
 ## Featured projects
 | Project | What it does | Tech |

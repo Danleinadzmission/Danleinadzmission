@@ -22,5 +22,7 @@ Junior full-stack developer in Auckland, NZ. I build web apps end to end with Ja
 | [NZ Construction QA Tool](https://github.com/Danleinadzmission/NZ_CONSTRUCTION_QATOOL) (personal project) | Mobile-first QA and health & safety app for NZ commercial construction: QA sheets (or AI-generated from specs), defects by trade, council-ready evidence packs | Next.js · TypeScript · Supabase · Claude API |
 
 
-## GitHub streak
+## 📊 GitHub stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Danleinadzmission&show_icons=true&theme=tokyonight&hide_border=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=Danleinadzmission&layout=compact&theme=tokyonight&hide_border=true)
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=Danleinadzmission&theme=tokyonight&hide_border=true)
